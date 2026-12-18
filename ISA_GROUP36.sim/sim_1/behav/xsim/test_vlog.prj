@@ -1,0 +1,44 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ISA_GROUP36.srcs/sources_1/new/ALU.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_1bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_8bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/And_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Branch_Control.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/CMOV.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/CPU.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Control_Unit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Data_Memory.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Data_Path.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Decrement_by4_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Hamming_Weight.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Increment_by4_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Instruction_Cache.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/LUI_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Mux_2to1_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Mux_2to1_5bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Mux_3to1_5bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/NOR_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Not_32_bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Or_32_bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/PC_counter.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Program_Counter.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Register_bank.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/SGT_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/SLT_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_left_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_right_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_right_arithmetic_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/Sign_Extend.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/Subtract_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/XOR_gate.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/imports/ISE/mux_16to1_32.v" \
+"../../../../ISA_GROUP36.srcs/sources_1/new/signex_18_to_32bit.v" \
+"../../../../ISA_GROUP36.srcs/sim_1/new/Testbench.v" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

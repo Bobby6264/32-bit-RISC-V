@@ -1,0 +1,72 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/ALU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module ALU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_1bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Adder_1bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Adder_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Adder_8bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Adder_8bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/And_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module And_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Branch_Control.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module branch_control
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/CMOV.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CMOV
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/CPU.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CPU
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Control_Unit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module control_unit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Data_Memory.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Memory
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Data_Path.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Data_Path
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Decrement_by4_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Decrement_by4_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Hamming_Weight.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Hamming_Weight
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Increment_by4_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Increment_by4_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Instruction_Cache.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Instruction_Cache
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/LUI_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module LUI_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Mux_2to1_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux_2to1_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Mux_2to1_5bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux_2to1_5bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Mux_3to1_5bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Mux_3to1_5bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/NOR_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Nor_32_bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Not_32_bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Not_32_bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Or_32_bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Or_32_bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/PC_counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc_adder
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Program_Counter.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module pc
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Register_bank.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Register_bank
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/SGT_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SGT_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/SLT_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module SLT_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_left_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Shift_left_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_right_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Shift_right_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Shift_right_arithmetic_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Shift_right_arithmetic_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/Sign_Extend.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module signex_28_to_32
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/Subtract_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Subtract_32bit
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/XOR_gate.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module XOR_gate
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/imports/ISE/mux_16to1_32.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module mux_16to1_32
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sources_1/new/signex_18_to_32bit.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module signex_18_to_32
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/Users/lubes/Downloads/ISA_GROUP36/ISA_GROUP36/ISA_GROUP36.srcs/sim_1/new/Testbench.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module test

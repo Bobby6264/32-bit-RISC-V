@@ -1,0 +1,49 @@
+Vivado Simulator v2024.1
+Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
+Copyright 2022-2024 Advanced Micro Devices, Inc. All Rights Reserved.
+Running: C:/Xilinx/Vivado/2024.1/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip -L xpm --snapshot test_behav xil_defaultlib.test xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.control_unit
+Compiling module xil_defaultlib.Mux_2to1_32bit
+Compiling module xil_defaultlib.pc_adder
+Compiling module xil_defaultlib.pc
+Compiling module xil_defaultlib.Instruction_Cache
+Compiling module xil_defaultlib.signex_28_to_32
+Compiling module xil_defaultlib.signex_18_to_32
+Compiling module xil_defaultlib.Mux_3to1_5bit
+Compiling module xil_defaultlib.Mux_2to1_5bit
+Compiling module xil_defaultlib.Register_bank
+Compiling module xil_defaultlib.Adder_1bit
+Compiling module xil_defaultlib.Adder_8bit
+Compiling module xil_defaultlib.Adder_32bit
+Compiling module xil_defaultlib.Not_32_bit
+Compiling module xil_defaultlib.Subtract_32bit
+Compiling module xil_defaultlib.And_32bit
+Compiling module xil_defaultlib.Or_32_bit
+Compiling module xil_defaultlib.XOR_gate
+Compiling module xil_defaultlib.Nor_32_bit
+Compiling module xil_defaultlib.Shift_left_32bit
+Compiling module xil_defaultlib.Shift_right_32bit
+Compiling module xil_defaultlib.Shift_right_arithmetic_32bit
+Compiling module xil_defaultlib.Increment_by4_32bit
+Compiling module xil_defaultlib.Decrement_by4_32bit
+Compiling module xil_defaultlib.SLT_32bit
+Compiling module xil_defaultlib.SGT_32bit
+Compiling module xil_defaultlib.LUI_32bit
+Compiling module xil_defaultlib.Hamming_Weight
+Compiling module xil_defaultlib.CMOV
+Compiling module xil_defaultlib.mux_16to1_32
+Compiling module xil_defaultlib.ALU
+Compiling module xil_defaultlib.Data_Memory
+Compiling module xil_defaultlib.Data_Path
+Compiling module xil_defaultlib.branch_control
+Compiling module xil_defaultlib.CPU
+Compiling module xil_defaultlib.test
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot test_behav
